@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rice Inspection</title>
+</head>
+<body>
+    <h1>Rice Inspection Results</h1>
+    <p>Gray Image:</p>
+    <img src="{{ gray_image }}" alt="Gray Image">
+    <p>Binary Image:</p>
+    <img src="{{ binary_image }}" alt="Binary Image">
+    <p>Contour Image:</p>
+    <img src="{{ contour_image }}" alt="Contour Image">
+    <p>Labeled Image:</p>
+    <img src="{{ labeled_image }}" alt="Labeled Image">
+    <h2>Statistics</h2>
+    <p>Total Rice Grains: {{ rice_count }}</p>
+    <p>Average Grain Size: {{ average_size }} mm</p>
+</body>
+</html>
+

@@ -1,0 +1,11 @@
+References
+[1] S. Kumar and A. Yadav, "Rice Classification using Machine Learning and Image Processing," International Journal of Advanced Computer Science and Applications, vol. 10, no. 5, pp. 45-53, 2019.
+[2] M. P. Waghmare, P. K. Singh, and A. K. Gupta, "Rice Quality Classification Using Image Processing and Machine Learning," Proceedings of the IEEE International Conference on Image Processing, pp. 1290-1294, 2020.
+[3] L. M. Ramos, A. P. Oliveira, and J. F. Costa, "Rice Grain Detection Using Contour and Aspect Ratio Analysis," Journal of Agricultural Engineering Research, vol. 18, no. 3, pp. 12-17, 2021.
+[4] R. B. Arora, P. S. Gupta, and P. K. Mishra, "Enhancing Rice Grain Quality Evaluation Using Morphological Operations," IEEE Transactions on Image Processing, vol. 30, no. 7, pp. 1984-1993, 2022.
+[5] T. Y. Zang and Z. R. Liao, "Rice Quality Classification Using Deep Learning Networks," Journal of Agricultural Science and Technology, vol. 25, no. 2, pp. 90-98, 2023.
+[6] D. B. Patel and S. K. Mishra, "Application of Convolutional Neural Networks for Rice Quality Classification," IEEE Access, vol. 8, pp. 153328-153338, 2020.
+[7] P. M. Choudhary and A. R. Sharma, "Combining Image Segmentation and Classification for Automated Rice Quality Assessment," Computers and Electronics in Agriculture, vol. 151, pp. 100-108, 2018.
+[8] G. J. Ngan and W. H. Chan, "Real-time Rice Quality Monitoring System Using Image Processing and IoT," Sensors, vol. 19, no. 14, pp. 3122, 2019.
+[9] S. A. Shah and S. K. Saha, "Hyperspectral Imaging and Machine Learning for Rice Grain Quality Assessment," Computers in Agriculture and Natural Resources, vol. 12, no. 5, pp. 142-150, 2021.
+[10] R. K. Sharma and M. S. Bansal, "Hyperspectral Imaging for Rice Quality Assessment: A Review," Food Control, vol. 112, pp. 107096, 2020

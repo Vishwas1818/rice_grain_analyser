@@ -1,0 +1,4 @@
+scp suprth_05@192.168.225.187:/home/suprth_05/Desktop/rice4/rida1.py pi@192.168.225.35:/home/pi/Desktop
+scp pi@192.168.225.35:/home/pi/Desktop/rice1.jpg suprth_05@192.168.225.187:/home/suprth_05/Desktop/rice4
+scp suprth_05@192.168.225.187:/home/suprth_05/Desktop/rice4/rice32.py pi@192.168.225.35:/home/pi/Desktop
+scp suprth_05@192.168.225.187:/home/suprth_05/Desktop/rice4/images.png pi@192.168.225.35:/home/pi/Desktop
